@@ -1,0 +1,1 @@
+App architecture, technologies apply to app
